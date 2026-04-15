@@ -70,7 +70,7 @@ export default function Home() {
 
     try {
       setStatus("transcribing");
-      const response = await fetch("/api/route", {
+      const response = await fetch("/api", {
         method: "POST",
         body: formData,
       });
@@ -290,7 +290,7 @@ export default function Home() {
 
         {/* Footer */}
         <footer className="mt-32 pt-8 border-t border-slate-900 text-center text-slate-600 text-sm">
-          <p>© 2024 Whisperer AI Engine. Built with Next.js & OpenAI.</p>
+          <p>© 2026 Whisperer AI Engine. Built with Next.js & OpenAI.</p>
         </footer>
       </main>
     </div>
